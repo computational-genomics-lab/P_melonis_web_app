@@ -1,0 +1,223 @@
+/* Home page: introduction, genus index, genome table. */
+
+.intro {
+  margin-bottom: 2rem;
+}
+
+.intro p {
+  font-size: 1.08rem;
+}
+
+/*
+ * The genus index: the page's one loud element. Each genus is a toggle that
+ * filters the table; its strain count sits in superscript like a citation.
+ */
+.genera {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 1.6rem;
+  padding: 1.25rem 0 1.5rem;
+  margin-bottom: 1.5rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+:global(html body) .genus {
+  appearance: none;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  padding: 0.1rem 0 0.15rem;
+  color: var(--moss-ink);
+  cursor: pointer;
+  font: inherit;
+  line-height: 1.15;
+}
+
+.genusName {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.35rem, 1.1rem + 1vw, 1.9rem);
+  transition: color 120ms ease;
+}
+
+.genusCount {
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-left: 0.15rem;
+  top: -0.9em;
+}
+
+:global(html body) .genus:hover .genusName {
+  color: var(--cotton-blue);
+}
+
+:global(html body) .genus[aria-pressed='true'] {
+  border-bottom-color: var(--spore);
+}
+
+:global(html body) .genus[aria-pressed='true'] .genusName {
+  color: var(--cotton-blue-deep);
+}
+
+/* When one genus is chosen, the others recede. */
+.genera:has([aria-pressed='true']) .genus[aria-pressed='false'] .genusName {
+  color: #7d8f88;
+}
+
+/* ---------- Toolbar ---------- */
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+:global(html body) .search {
+  flex: 0 1 22rem;
+  min-width: 14rem;
+}
+
+:global(html body) .count {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+:global(html body) .clear {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--cotton-blue);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:global(html body) .clear:hover {
+  background: none;
+  color: var(--cotton-blue-deep);
+}
+
+.views {
+  margin-left: auto;
+  display: inline-flex;
+  border: 1px solid var(--cotton-blue);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+:global(html body) .views button {
+  border: none;
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--cotton-blue);
+  font-weight: 600;
+  padding: 0.4rem 0.9rem;
+}
+
+:global(html body) .views button + button {
+  border-left: 1px solid var(--cotton-blue);
+}
+
+:global(html body) .views button[aria-pressed='true'] {
+  background: var(--cotton-blue);
+  color: #fff;
+}
+
+/* ---------- Genome table ---------- */
+
+.tableWrap {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.genomes thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+:global(html body) .genomes tbody tr:hover td {
+  background: #f6f8f6;
+}
+
+:global(html body) .species {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.06rem;
+  white-space: nowrap;
+}
+
+:global(html body .page) .num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+:global(html body .page) .genomes td {
+  vertical-align: baseline;
+}
+
+.none {
+  color: var(--muted);
+  font-style: italic;
+}
+
+:global(html body) .action {
+  text-align: right;
+  white-space: nowrap;
+}
+
+:global(html body) .action a {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 2rem 1rem;
+}
+
+.tree {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+/* The tree component floats itself as a sidebar; here it is the whole view. */
+.tree :global(.leftcolumn) {
+  float: none;
+  width: 100%;
+  border: none;
+  padding: 0;
+  margin: 0;
+  background: none;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+  .views {
+    margin-left: 0;
+  }
+}

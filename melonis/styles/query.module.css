@@ -1,0 +1,68 @@
+/* Side navigation for the Query and Tools pages. */
+
+.verticalNav {
+  float: left;
+  width: 280px;
+  margin-right: 20px;
+  padding: 0.25rem 0;
+}
+
+.verticalNav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 1px solid var(--rule);
+}
+
+.verticalNav li {
+  margin: 0;
+  padding: 0.6rem 1rem;
+  border-left: 3px solid transparent;
+  margin-left: -2px;
+  color: var(--moss-soft);
+  font-size: 0.98rem;
+  line-height: 1.35;
+  cursor: pointer;
+}
+
+.verticalNav li:hover {
+  color: var(--cotton-blue);
+}
+
+.verticalNav li:focus-visible {
+  outline: 2px solid var(--cotton-blue);
+  outline-offset: -2px;
+}
+
+.verticalNav li.active {
+  border-left-color: var(--spore);
+  color: var(--moss-ink);
+  font-weight: 600;
+  background: var(--paper);
+}
+
+.verticalNav li a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.content {
+  margin-left: 300px;
+  padding: 1.5rem;
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+@media (max-width: 860px) {
+  .verticalNav {
+    float: none;
+    width: 100%;
+    margin: 0 0 1.25rem;
+  }
+
+  .content {
+    margin-left: 0;
+  }
+}

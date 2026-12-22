@@ -1,0 +1,390 @@
+/*
+ * EumicrobeDB visual system.
+ *
+ * Colours come from the mycology bench: moss ink and lichen for the ground,
+ * lactophenol cotton blue (the stain used on hyphae) for everything you can
+ * act on, and spore ochre only to mark the current selection.
+ *
+ * Element rules are prefixed with `html body` because Bootstrap 3 is loaded
+ * from a CDN after this file and would otherwise win at equal specificity.
+ */
+
+:root {
+  --moss-ink: #17312c;
+  --moss-soft: #2c4a44;
+  --lichen: #eef2ee;
+  --paper: #ffffff;
+  --cotton-blue: #2f4fa2;
+  --cotton-blue-deep: #233c7e;
+  --cotton-blue-wash: #e8edf8;
+  --spore: #c99a2e;
+  --rule: #c9d4ce;
+  --muted: #56665f;
+
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --measure: 68ch;
+  --page-width: 1240px;
+  --radius: 6px;
+}
+
+/* Bootstrap 3 sets html { font-size: 10px }; restore the browser default so rem means 16px. */
+html:root {
+  font-size: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--lichen);
+  color: var(--moss-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- Type ---------- */
+
+html body h1,
+html body h2,
+html body h3,
+html body h4 {
+  font-family: var(--font-sans);
+  color: var(--moss-ink);
+  line-height: 1.2;
+  text-shadow: none;
+  text-align: left;
+  margin: 0 0 0.6em;
+}
+
+html body h1 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  letter-spacing: -0.01em;
+}
+
+html body h2 { font-size: 1.5rem; font-weight: 600; }
+html body h3 { font-size: 1.2rem; font-weight: 600; }
+html body h4 { font-size: 1.05rem; font-weight: 600; }
+html body h5 { font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem; color: var(--moss-soft); }
+
+html body p {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--moss-soft);
+  max-width: var(--measure);
+}
+
+/* Latin binomials: the one place the serif italic speaks in running text. */
+html body i,
+html body em,
+.taxon {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.06em;
+}
+
+html body a {
+  color: var(--cotton-blue);
+  text-decoration: none;
+}
+
+html body a:hover {
+  color: var(--cotton-blue-deep);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+html body :focus-visible {
+  outline: 2px solid var(--cotton-blue);
+  outline-offset: 2px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul li {
+  margin-bottom: 0.5rem;
+}
+
+/* ---------- Masthead ---------- */
+
+.masthead {
+  background: var(--moss-ink);
+  color: var(--lichen);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding: 0.9rem max(1.25rem, calc((100vw - var(--page-width)) / 2));
+}
+
+html body .masthead a.wordmark {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  color: var(--lichen);
+  text-decoration: none;
+}
+
+.wordmark-db {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+}
+
+.wordmark-site {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: #cfdcd5;
+}
+
+.wordmark-site.taxon {
+  font-style: italic;
+}
+
+.masthead-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+}
+
+.masthead-nav li {
+  margin: 0;
+}
+
+html body .masthead-nav a {
+  display: inline-block;
+  padding: 0.35rem 0 0.3rem;
+  color: #cfdcd5;
+  font-weight: 500;
+  font-size: 0.98rem;
+  border-bottom: 2px solid transparent;
+  text-decoration: none;
+}
+
+html body .masthead-nav a:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+html body .masthead-nav a[aria-current='page'] {
+  color: #fff;
+  border-bottom-color: var(--spore);
+}
+
+html body .masthead :focus-visible {
+  outline-color: var(--spore);
+}
+
+/* ---------- Page frame ---------- */
+
+.page {
+  flex: 1;
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 3rem;
+}
+
+/* Clear the floated side navigation used by Query and Tools. */
+.page::after {
+  content: '';
+  display: table;
+  clear: both;
+}
+
+/* Working surfaces used across the tool, query and statistics pages. */
+.rightcolumn,
+.leftcolumn {
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.rightcolumn {
+  float: right;
+  width: calc(100% - 300px);
+}
+
+.leftcolumn {
+  float: left;
+  width: 280px;
+  margin-right: 20px;
+  background: #f6f8f6;
+}
+
+@media (max-width: 860px) {
+  .rightcolumn,
+  .leftcolumn {
+    float: none;
+    width: 100%;
+    margin: 0 0 1.25rem;
+  }
+}
+
+/* ---------- Forms (zero specificity: component libraries win) ---------- */
+
+:where(.page) :where(input[type='text'], input[type='number'], input[type='search'], input:not([type]), select, textarea) {
+  font: inherit;
+  color: var(--moss-ink);
+  background: var(--paper);
+  border: 1px solid #9fb0a8;
+  border-radius: 4px;
+  padding: 0.45rem 0.6rem;
+  max-width: 100%;
+}
+
+:where(.page) :where(textarea) {
+  width: 100%;
+  min-height: 9rem;
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  font-size: 0.9rem;
+}
+
+:where(.page) :where(input, select, textarea):focus {
+  border-color: var(--cotton-blue);
+  outline: 2px solid var(--cotton-blue-wash);
+}
+
+:where(.page) :where(label) {
+  font-weight: 600;
+  color: var(--moss-soft);
+  margin-right: 0.4rem;
+}
+
+:where(.page) :where(button, input[type='submit']) {
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  background: var(--cotton-blue);
+  border: 1px solid var(--cotton-blue);
+  border-radius: 4px;
+  padding: 0.45rem 1rem;
+  cursor: pointer;
+}
+
+:where(.page) :where(button, input[type='submit']):hover {
+  background: var(--cotton-blue-deep);
+}
+
+:where(.page) :where(button):disabled {
+  background: #9fb0a8;
+  border-color: #9fb0a8;
+  cursor: progress;
+}
+
+/* Kept for components that still use the old button classes. */
+.Button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--cotton-blue);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--cotton-blue);
+  cursor: pointer;
+}
+
+.Highlighted {
+  background: var(--cotton-blue);
+  color: #fff;
+}
+
+/* ---------- Tables ---------- */
+
+html body .page table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--paper);
+  font-variant-numeric: tabular-nums;
+}
+
+html body .page th {
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--muted);
+  background: #f6f8f6;
+  border-bottom: 1px solid var(--rule);
+  padding: 0.65rem 0.9rem;
+}
+
+html body .page td {
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid #e3e9e5;
+  vertical-align: top;
+}
+
+html body .page tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  border-top: 1px solid var(--rule);
+  padding: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+html body .footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.logo {
+  height: 2.2rem;
+  width: auto;
+  border-radius: 4px;
+}
+
+@media (max-width: 640px) {
+  .masthead {
+    padding: 0.75rem 1.25rem 0.5rem;
+  }
+
+  .masthead-nav {
+    gap: 0 1.1rem;
+  }
+
+  html body .masthead-nav a {
+    font-size: 0.92rem;
+  }
+
+  .page {
+    padding-top: 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Latin names inside the serif heading are already serif: keep their size. */
+html body h1 i {
+  font-size: 1em;
+}

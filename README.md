@@ -1,19 +1,31 @@
-# P. melonis genome portal
+# EumicrobeDB genome portals
 
-A web portal for browsing and searching the genomes of three *Phytophthora melonis* strains
-(CPHST BL23, Pmelo_OSU-2014 and MCC 9865 WB). It is a Next.js application backed by a MySQL
-database in the GAL schema, and it is the web front end that
+Web portals for browsing and searching eukaryotic microbe genomes. Each one is a Next.js
+application backed by a MySQL database in the GAL schema, and each is the web front end that
 [galEupy](https://github.com/computational-genomics-lab/galEupy) installs and configures.
 
-What it offers:
+This repository holds one portal per folder:
 
-- genome and scaffold statistics for each strain, with charts
+| Folder | Portal | Genomes |
+|---|---|---|
+| [`oomycetes/`](oomycetes/) | oomycetes.eumicrobedb.org | Oomycetes: *Phytophthora*, *Pythium*, *Albugo* and relatives |
+| [`melonis/`](melonis/) | melonis.eumicrobedb.org | *Phytophthora melonis* strains |
+| [`apiospora/`](apiospora/) | apiospora.eumicrobedb.org | *Apiospora* and the related fungi *Arthrinium* and *Nigrospora* |
+
+The three folders share most of their code. Each keeps its own history, which runs back to when
+the portals lived on separate branches. A portal's name, heading and introduction are set in its
+`site.config.js`.
+
+What each portal offers:
+
+- a genome index with scaffold counts and assembly sizes, read from each assembly's FASTA index
+- genome and scaffold statistics, with charts
 - gene search by gene ID, gene name, genome location, primary annotation, protein domain, COG,
   KEGG, KEGG orthology and gene cluster
 - a JBrowse 2 genome browser
 - sequence tools: BLAST, pairwise alignment (bl2seq), subsequence extraction, EMBOSS translation,
   position-specific scoring matrices and dipeptide frequencies
-- downloads of the genome files
+- downloads of each strain's genome files
 
 ## Requirements
 
@@ -21,29 +33,31 @@ What it offers:
 - MySQL with the genome database loaded (galEupy does this)
 - legacy NCBI BLAST (`blastall`, `bl2seq`), EMBOSS (`transeq`) and Perl on the server's `PATH`,
   for the sequence tools
+- PM2, to keep a portal running in production
 
 ## Setup
 
-The quickest route is galEupy's installer. It clones this repository, writes the database settings,
-builds the JBrowse configuration and starts the app:
+Run these commands inside the folder of the portal you want, for example `melonis/`:
 
 ```bash
-bash modify_nextjs_app.sh      # run from a galEupy checkout; see its README
-```
-
-To set it up by hand:
-
-```bash
-git clone https://github.com/computational-genomics-lab/P_melonis_web_app
-cd P_melonis_web_app
 npm install
-cp .env.example .env.local     # then fill in DB_HOST, DB_USER, DB_PASSWORD, DB_NAME
-npm run dev                    # http://localhost:3001
+cp .env.local.example .env.local     # then fill in DB_HOST, DB_USER, DB_PASSWORD, DB_NAME
+npm run dev                          # for development only
 ```
 
-For production, run `npm run build` and then `npm start`.
+For production, build once and let PM2 run `next start`:
 
-Some data is not in the repository and has to be provided on the server:
+```bash
+NEXT_DIST_DIR=.next-prod npx next build
+pm2 start ecosystem.config.js        # then: pm2 save
+```
+
+`ecosystem.config.js` sets the port, the restart policy and the memory limit. After a code change,
+rebuild and run `pm2 reload <name>`. Don't run `next dev` under PM2: it restarts in a loop when its
+port is held.
+
+Some data is not in the repository and has to be provided on the server, inside the portal's
+folder:
 
 | What | Where |
 |---|---|
@@ -51,13 +65,17 @@ Some data is not in the repository and has to be provided on the server:
 | BLAST databases, one per organism | `pages/components/BLAST_DATA/BLASTN_DATA/` |
 | JBrowse 2 configuration | `pages/components/visualization/config.json` |
 
-## Layout
+## Layout of a portal
 
 - `pages/` holds the pages and navigation.
-- `pages/api/` holds the server routes: database queries (`querypage_calls/`, `statistics_calls/`)
-  and the sequence tools (`analysis_tools/`, with their Perl helper scripts in `scripts/`).
+- `pages/api/` holds the server routes: database queries (`querypage_calls/`, `statistics_calls/`),
+  genome downloads and summaries, and the sequence tools (`analysis_tools/`, with their Perl
+  helper scripts in `scripts/`).
 - `pages/components/` holds the React components for queries, plots, the analysis tools and the
   genome browser.
+- `lib/server/` holds shared server code: the database pool, request checks, the limit on
+  concurrent tool runs, and per-request scratch directories.
+- `styles/` holds the site's styles. `styles/globals.css` defines the colours and type.
 
 ## Credits
 

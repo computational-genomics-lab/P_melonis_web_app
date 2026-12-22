@@ -1,0 +1,3594 @@
+{
+  "assemblies": [
+    {
+      "name": "Albcan_2VRR.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Albcan_2VRR.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Albcan_2VRR.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Albcan_2VRR.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Albcan_Ac2v.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Albcan_Ac2v.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Albcan_Ac2v.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Albcan_Ac2v.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Albcan_Ac.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Albcan_Ac.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Albcan_Ac.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Albcan_Ac.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Albcan_Em2.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Albcan_Em2.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Albcan_Em2.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Albcan_Em2.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Alblai_Nc14.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Alblai_Nc14.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Alblai_Nc14.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Alblai_Nc14.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_197901.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_197901.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_197901.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_197901.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_APO3.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_APO3.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_APO3.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_APO3.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_D2.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_D2.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_D2.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_D2.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_Da.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_Da.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_Da.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_Da.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_FDL457.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_FDL457.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_FDL457.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_FDL457.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_Kv.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_Kv.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_Kv.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_Kv.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_Pc.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_Pc.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_Pc.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_Pc.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_SA.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_SA.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_SA.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_SA.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_Si.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_Si.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_Si.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_Si.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_Sv.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_Sv.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_Sv.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_Sv.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphast_Yx.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphast_Yx.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphast_Yx.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphast_Yx.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphcoc_103-1.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphcoc_103-1.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphcoc_103-1.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphcoc_103-1.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Apheut_ATCC.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Apheut_ATCC.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Apheut_ATCC.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Apheut_ATCC.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Apheut_EG109.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Apheut_EG109.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Apheut_EG109.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Apheut_EG109.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Apheut_MF1.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Apheut_MF1.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Apheut_MF1.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Apheut_MF1.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Apheut_NC1.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Apheut_NC1.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Apheut_NC1.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Apheut_NC1.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Apheut_pea.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Apheut_pea.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Apheut_pea.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Apheut_pea.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Apheut_RB84.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Apheut_RB84.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Apheut_RB84.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Apheut_RB84.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphinv_NJM0002.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphinv_NJM0002.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphinv_NJM0002.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphinv_NJM0002.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphinv_NJM9701.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphinv_NJM9701.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphinv_NJM9701.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphinv_NJM9701.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Aphste_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Aphste_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Aphste_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Aphste_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Brelac_SF5.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Brelac_SF5.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Brelac_SF5.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Brelac_SF5.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Eloana_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Eloana_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Eloana_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Eloana_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Elodim_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Elodim_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Elodim_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Elodim_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Elopro_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Elopro_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Elopro_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Elopro_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Elosen_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Elosen_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Elosen_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Elosen_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Elound_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Elound_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Elound_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Elound_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloaba_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloaba_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloaba_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloaba_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloalt_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloalt_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloalt_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloalt_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Globar_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Globar_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Globar_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Globar_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocam_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocam_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocam_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocam_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocan_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocan_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocan_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocan_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocar_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocar_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocar_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocar_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloced_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloced_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloced_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloced_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_13-22.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_13-22.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_13-22.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_13-22.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_81774-98.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_81774-98.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_81774-98.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_81774-98.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_99-1880.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_99-1880.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_99-1880.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_99-1880.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_99-2070.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_99-2070.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_99-2070.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_99-2070.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_C205.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_C205.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_C205.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_C205.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_C206.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_C206.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_C206.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_C206.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_C223.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_C223.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_C223.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_C223.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_C228.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_C228.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_C228.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_C228.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocry_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocry_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocry_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocry_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocyl_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocyl_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocyl_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocyl_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocyl_DAOMC.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocyl_DAOMC.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocyl_DAOMC.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocyl_DAOMC.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocyl_IMI.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocyl_IMI.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocyl_IMI.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocyl_IMI.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glocys_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glocys_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glocys_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glocys_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glodeb_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glodeb_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glodeb_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glodeb_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloech_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloech_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloech_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloech_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloemi_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloemi_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloemi_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloemi_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloeri_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloeri_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloeri_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloeri_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glohet_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glohet_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glohet_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glohet_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glohua_Chen521.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glohua_Chen521.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glohua_Chen521.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glohua_Chen521.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_73028-97.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_73028-97.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_73028-97.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_73028-97.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_C20.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_C20.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_C20.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_C20.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_C216.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_C216.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_C216.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_C216.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_C246.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_C246.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_C246.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_C246.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_DAOMBR486.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_DAOMBR486.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_DAOMBR486.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_DAOMBR486.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_DAOMC.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_DAOMC.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_DAOMC.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_DAOMC.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_IMI.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_IMI.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_IMI.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_IMI.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloirr_NBRC.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloirr_NBRC.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloirr_NBRC.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloirr_NBRC.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloiwa_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloiwa_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloiwa_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloiwa_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloiwa_DAOMBR242034.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloiwa_DAOMBR242034.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloiwa_DAOMBR242034.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloiwa_DAOMBR242034.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gloluc_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Gloluc_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Gloluc_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Gloluc_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glomam_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glomam_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glomam_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glomam_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glomeg_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glomeg_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glomeg_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glomeg_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Glomid_CBS.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Glomid_CBS.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Glomid_CBS.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Glomid_CBS.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Pereff_UA202013.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Pereff_UA202013.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Pereff_UA202013.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Pereff_UA202013.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Persor_P6.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Persor_P6.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Persor_P6.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Persor_P6.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Phyaga_3770.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Phyaga_3770.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Phyaga_3770.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Phyaga_3770.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Phycap_LT263.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Phycap_LT263.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Phycap_LT263.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Phycap_LT263.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Phycap_WB2.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Phycap_WB2.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Phycap_WB2.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Phycap_WB2.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Phyinf_1306.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Phyinf_1306.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Phyinf_1306.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Phyinf_1306.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Phyplu_TJ71.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Phyplu_TJ71.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Phyplu_TJ71.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Phyplu_TJ71.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_2457.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_2457.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_2457.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_2457.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_2858.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_2858.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_2858.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_2858.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_3444.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_3444.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_3444.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_3444.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_JS2.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_JS2.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_JS2.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_JS2.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_KACC-40412.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_KACC-40412.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_KACC-40412.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_KACC-40412.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_KACC-40468.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_KACC-40468.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_KACC-40468.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_KACC-40468.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_KACC-48988.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_KACC-48988.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_KACC-48988.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_KACC-48988.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_KACC-48989.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_KACC-48989.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_KACC-48989.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_KACC-48989.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    },
+    {
+      "name": "Physoj_PS-K1.fna",
+      "sequence": {
+        "type": "ReferenceSequenceTrack",
+        "trackId": "Physoj_PS-K1.fna-ReferenceSequenceTrack",
+        "adapter": {
+          "type": "IndexedFastaAdapter",
+          "fastaLocation": {
+            "uri": "/genomes/Physoj_PS-K1.fna",
+            "locationType": "UriLocation"
+          },
+          "faiLocation": {
+            "uri": "/genomes/Physoj_PS-K1.fna.fai",
+            "locationType": "UriLocation"
+          }
+        }
+      }
+    }
+  ],
+
+  "configuration": {
+    "theme": {
+      "typography": {
+        "fontSize": 22
+      },
+      "spacing": 2,
+      "palette": {
+        "primary": {
+          "main": "#311b92"
+        },
+        "secondary": {
+          "main": "#0097a7"
+        },
+        "tertiary": {
+          "main": "#f57c00"
+        },
+        "quaternary": {
+          "main": "#d50000"
+        }
+      }
+    }
+  },
+
+  "connections": [],
+  "defaultSession": {
+    "name": "New Session"
+  },
+  "tracks": [
+    {
+      "type": "FeatureTrack",
+      "trackId": "Albcan_2VRR.gff3",
+      "name": "Albcan_2VRR.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Albcan_2VRR.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Albcan_2VRR.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Albcan_2VRR.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Albcan_Ac2v.gff3",
+      "name": "Albcan_Ac2v.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Albcan_Ac2v.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Albcan_Ac2v.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Albcan_Ac2v.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Albcan_Ac.gff3",
+      "name": "Albcan_Ac.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Albcan_Ac.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Albcan_Ac.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Albcan_Ac.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Albcan_Em2.gff3",
+      "name": "Albcan_Em2.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Albcan_Em2.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Albcan_Em2.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Albcan_Em2.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Alblai_Nc14.gff3",
+      "name": "Alblai_Nc14.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Alblai_Nc14.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Alblai_Nc14.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Alblai_Nc14.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_197901.gff3",
+      "name": "Aphast_197901.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_197901.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_197901.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_197901.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_APO3.gff3",
+      "name": "Aphast_APO3.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_APO3.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_APO3.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_APO3.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_D2.gff3",
+      "name": "Aphast_D2.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_D2.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_D2.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_D2.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_Da.gff3",
+      "name": "Aphast_Da.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_Da.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_Da.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_Da.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_FDL457.gff3",
+      "name": "Aphast_FDL457.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_FDL457.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_FDL457.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_FDL457.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_Kv.gff3",
+      "name": "Aphast_Kv.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_Kv.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_Kv.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_Kv.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_Pc.gff3",
+      "name": "Aphast_Pc.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_Pc.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_Pc.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_Pc.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_SA.gff3",
+      "name": "Aphast_SA.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_SA.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_SA.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_SA.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_Si.gff3",
+      "name": "Aphast_Si.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_Si.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_Si.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_Si.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_Sv.gff3",
+      "name": "Aphast_Sv.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_Sv.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_Sv.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_Sv.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphast_Yx.gff3",
+      "name": "Aphast_Yx.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphast_Yx.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphast_Yx.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphast_Yx.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphcoc_103-1.gff3",
+      "name": "Aphcoc_103-1.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphcoc_103-1.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphcoc_103-1.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphcoc_103-1.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Apheut_ATCC.gff3",
+      "name": "Apheut_ATCC.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Apheut_ATCC.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Apheut_ATCC.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Apheut_ATCC.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Apheut_EG109.gff3",
+      "name": "Apheut_EG109.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Apheut_EG109.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Apheut_EG109.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Apheut_EG109.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Apheut_MF1.gff3",
+      "name": "Apheut_MF1.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Apheut_MF1.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Apheut_MF1.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Apheut_MF1.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Apheut_NC1.gff3",
+      "name": "Apheut_NC1.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Apheut_NC1.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Apheut_NC1.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Apheut_NC1.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Apheut_pea.gff3",
+      "name": "Apheut_pea.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Apheut_pea.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Apheut_pea.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Apheut_pea.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Apheut_RB84.gff3",
+      "name": "Apheut_RB84.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Apheut_RB84.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Apheut_RB84.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Apheut_RB84.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphinv_NJM0002.gff3",
+      "name": "Aphinv_NJM0002.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphinv_NJM0002.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphinv_NJM0002.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphinv_NJM0002.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphinv_NJM9701.gff3",
+      "name": "Aphinv_NJM9701.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphinv_NJM9701.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphinv_NJM9701.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphinv_NJM9701.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Aphste_CBS.gff3",
+      "name": "Aphste_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Aphste_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Aphste_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Aphste_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Brelac_SF5.gff3",
+      "name": "Brelac_SF5.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Brelac_SF5.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Brelac_SF5.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Brelac_SF5.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Eloana_CBS.gff3",
+      "name": "Eloana_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Eloana_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Eloana_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Eloana_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Elodim_CBS.gff3",
+      "name": "Elodim_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Elodim_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Elodim_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Elodim_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Elopro_CBS.gff3",
+      "name": "Elopro_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Elopro_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Elopro_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Elopro_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Elosen_CBS.gff3",
+      "name": "Elosen_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Elosen_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Elosen_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Elosen_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Elound_CBS.gff3",
+      "name": "Elound_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Elound_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Elound_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Elound_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloaba_CBS.gff3",
+      "name": "Gloaba_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloaba_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloaba_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloaba_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloalt_CBS.gff3",
+      "name": "Gloalt_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloalt_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloalt_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloalt_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Globar_CBS.gff3",
+      "name": "Globar_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Globar_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Globar_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Globar_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocam_CBS.gff3",
+      "name": "Glocam_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocam_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocam_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocam_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocan_CBS.gff3",
+      "name": "Glocan_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocan_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocan_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocan_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocar_CBS.gff3",
+      "name": "Glocar_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocar_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocar_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocar_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloced_CBS.gff3",
+      "name": "Gloced_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloced_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloced_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloced_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_13-22.gff3",
+      "name": "Glocry_13-22.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_13-22.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_13-22.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_13-22.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_81774-98.gff3",
+      "name": "Glocry_81774-98.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_81774-98.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_81774-98.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_81774-98.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_99-1880.gff3",
+      "name": "Glocry_99-1880.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_99-1880.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_99-1880.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_99-1880.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_99-2070.gff3",
+      "name": "Glocry_99-2070.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_99-2070.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_99-2070.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_99-2070.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_C205.gff3",
+      "name": "Glocry_C205.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_C205.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_C205.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_C205.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_C206.gff3",
+      "name": "Glocry_C206.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_C206.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_C206.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_C206.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_C223.gff3",
+      "name": "Glocry_C223.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_C223.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_C223.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_C223.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_C228.gff3",
+      "name": "Glocry_C228.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_C228.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_C228.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_C228.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocry_CBS.gff3",
+      "name": "Glocry_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocry_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocry_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocry_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocyl_CBS.gff3",
+      "name": "Glocyl_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocyl_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocyl_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocyl_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocyl_DAOMC.gff3",
+      "name": "Glocyl_DAOMC.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocyl_DAOMC.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocyl_DAOMC.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocyl_DAOMC.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocyl_IMI.gff3",
+      "name": "Glocyl_IMI.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocyl_IMI.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocyl_IMI.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocyl_IMI.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glocys_CBS.gff3",
+      "name": "Glocys_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glocys_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glocys_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glocys_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glodeb_CBS.gff3",
+      "name": "Glodeb_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glodeb_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glodeb_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glodeb_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloech_CBS.gff3",
+      "name": "Gloech_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloech_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloech_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloech_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloemi_CBS.gff3",
+      "name": "Gloemi_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloemi_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloemi_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloemi_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloeri_CBS.gff3",
+      "name": "Gloeri_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloeri_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloeri_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloeri_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glohet_CBS.gff3",
+      "name": "Glohet_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glohet_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glohet_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glohet_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glohua_Chen521.gff3",
+      "name": "Glohua_Chen521.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glohua_Chen521.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glohua_Chen521.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glohua_Chen521.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_73028-97.gff3",
+      "name": "Gloirr_73028-97.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_73028-97.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_73028-97.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_73028-97.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_C20.gff3",
+      "name": "Gloirr_C20.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_C20.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_C20.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_C20.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_C216.gff3",
+      "name": "Gloirr_C216.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_C216.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_C216.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_C216.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_C246.gff3",
+      "name": "Gloirr_C246.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_C246.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_C246.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_C246.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_CBS.gff3",
+      "name": "Gloirr_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_DAOMBR486.gff3",
+      "name": "Gloirr_DAOMBR486.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_DAOMBR486.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_DAOMBR486.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_DAOMBR486.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_DAOMC.gff3",
+      "name": "Gloirr_DAOMC.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_DAOMC.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_DAOMC.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_DAOMC.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_IMI.gff3",
+      "name": "Gloirr_IMI.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_IMI.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_IMI.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_IMI.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloirr_NBRC.gff3",
+      "name": "Gloirr_NBRC.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloirr_NBRC.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloirr_NBRC.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloirr_NBRC.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloiwa_CBS.gff3",
+      "name": "Gloiwa_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloiwa_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloiwa_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloiwa_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloiwa_DAOMBR242034.gff3",
+      "name": "Gloiwa_DAOMBR242034.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloiwa_DAOMBR242034.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloiwa_DAOMBR242034.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloiwa_DAOMBR242034.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Gloluc_CBS.gff3",
+      "name": "Gloluc_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Gloluc_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Gloluc_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Gloluc_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glomam_CBS.gff3",
+      "name": "Glomam_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glomam_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glomam_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glomam_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glomeg_CBS.gff3",
+      "name": "Glomeg_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glomeg_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glomeg_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glomeg_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Glomid_CBS.gff3",
+      "name": "Glomid_CBS.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Glomid_CBS.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Glomid_CBS.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Glomid_CBS.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Pereff_UA202013.gff3",
+      "name": "Pereff_UA202013.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Pereff_UA202013.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Pereff_UA202013.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Pereff_UA202013.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Persor_P6.gff3",
+      "name": "Persor_P6.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Persor_P6.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Persor_P6.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Persor_P6.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Phyaga_3770.gff3",
+      "name": "Phyaga_3770.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Phyaga_3770.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Phyaga_3770.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Phyaga_3770.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Phycap_LT263.gff3",
+      "name": "Phycap_LT263.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Phycap_LT263.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Phycap_LT263.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Phycap_LT263.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Phycap_WB2.gff3",
+      "name": "Phycap_WB2.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Phycap_WB2.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Phycap_WB2.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Phycap_WB2.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Phyinf_1306.gff3",
+      "name": "Phyinf_1306.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Phyinf_1306.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Phyinf_1306.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Phyinf_1306.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Phyplu_TJ71.gff3",
+      "name": "Phyplu_TJ71.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Phyplu_TJ71.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Phyplu_TJ71.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Phyplu_TJ71.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_2457.gff3",
+      "name": "Physoj_2457.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_2457.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_2457.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_2457.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_2858.gff3",
+      "name": "Physoj_2858.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_2858.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_2858.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_2858.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_3444.gff3",
+      "name": "Physoj_3444.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_3444.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_3444.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_3444.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_JS2.gff3",
+      "name": "Physoj_JS2.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_JS2.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_JS2.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_JS2.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_KACC-40412.gff3",
+      "name": "Physoj_KACC-40412.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_KACC-40412.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_KACC-40412.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_KACC-40412.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_KACC-40468.gff3",
+      "name": "Physoj_KACC-40468.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_KACC-40468.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_KACC-40468.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_KACC-40468.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_KACC-48988.gff3",
+      "name": "Physoj_KACC-48988.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_KACC-48988.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_KACC-48988.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_KACC-48988.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_KACC-48989.gff3",
+      "name": "Physoj_KACC-48989.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_KACC-48989.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_KACC-48989.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_KACC-48989.fna"
+      ]
+    },
+    {
+      "type": "FeatureTrack",
+      "trackId": "Physoj_PS-K1.gff3",
+      "name": "Physoj_PS-K1.gff3",
+      "adapter": {
+        "type": "Gff3TabixAdapter",
+        "gffGzLocation": {
+          "uri": "/genomes/Physoj_PS-K1.gff3.gz",
+          "locationType": "UriLocation"
+        },
+        "index": {
+          "location": {
+            "uri": "/genomes/Physoj_PS-K1.gff3.gz.tbi",
+            "locationType": "UriLocation"
+          },
+          "indexType": "TBI"
+        }
+      },
+      "assemblyNames": [
+        "Physoj_PS-K1.fna"
+      ]
+    }
+  ]
+}
